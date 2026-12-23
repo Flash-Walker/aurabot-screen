@@ -1,0 +1,27 @@
+{
+  "name": "@flash-walker/screen",
+  "version": "0.2.0",
+  "description": "用 hdc 操作鸿蒙手机：命令开应用、点按滑、打字按键、看图看文字，还能自己挑应用去玩一阵、边看边记读到的内容再回来汇报",
+  "license": "MIT",
+  "author": "Flash-Walker",
+  "type": "module",
+  "main": "index.mjs",
+  "keywords": ["aurabot", "aurabot-module", "harmonyos", "hdc", "screen"],
+  "scripts": {
+    "test": "node --test test/unit.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Flash-Walker/aurabot-screen.git"
+  },
+  "aurabot": {
+    "api": 3,
+    "displayName": "手机屏幕",
+    "category": "tool",
+    "kind": "plugin",
+    "platforms": ["*"],
+    "capabilities": ["filesystem", "process"],
+    "minPluginVersion": "2.0.0-beta.62",
+    "usage": "主人私聊：/手机 看|状态|桌面|开 <应用> [像人]|停 <应用>|玩 <分钟> [应用] [想干嘛…] [像人]|停。工具：screen_see / screen_layout / screen_tap / screen_swipe / screen_type / screen_key / screen_open / screen_app / screen_status / screen_play / screen_stop。"
+  }
+}
