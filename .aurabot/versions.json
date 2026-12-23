@@ -1,0 +1,10 @@
+{
+  "@flash-walker/screen": {
+    "version": "0.2.0",
+    "artifact": {
+      "url": "https://github.com/Flash-Walker/aurabot-screen/releases/download/v0.2.0/screen-0.2.0.zip",
+      "sha256": "5c8fe9f3b7034d4a0e15a0728898092d72f2549c0ac2691f2e9ae3ae9739bab6",
+      "size": 53267
+    }
+  }
+}
